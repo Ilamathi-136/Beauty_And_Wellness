@@ -1,8 +1,8 @@
 # Beauty and Wellness
 
-**Data Science Internship – Skincare Review Sentiment Analysis**
+*Data Science Internship – Skincare Review Sentiment Analysis*
 
-By **Ilamathi**
+By *Ilamathi M*
 
 ## About this project
 
@@ -10,9 +10,9 @@ When people buy skincare products online, they often leave a star rating and a w
 
 In this project, I use simple data science methods to:
 
-- sort reviews into **positive**, **negative** and **neutral**
-- find what customers **like** most (for example texture, smell, results)
-- find what customers **complain** about most (for example packaging, price, delivery)
+- sort reviews into *positive, **negative* and *neutral*
+- find what customers *like* most (for example texture, smell, results)
+- find what customers *complain* about most (for example packaging, price, delivery)
 
 ## Week 1: Problem definition
 
@@ -23,23 +23,37 @@ In Week 1, I chose the business problem and made a plan. The report covers:
 - the data I need
 - my step-by-step plan and the tools I will use
 
-📄 **Report:** [Week1_Skincare_Sentiment_Analysis_Report_Simple.docx](Week1_Skincare_Sentiment_Analysis_Report_Simple.docx)
+📄 *Report:* [Week 1 – Skincare Sentiment Analysis Report](Week1_Skincare_Sentiment_Analysis_Report_Simple.pdf)
 
-## Week 2: Data sourcing strategy and initial analysis planning
+## Week 2: Data sourcing strategy
 
-This repository contains my Week 2 work on data identification, sourcing strategy and initial analysis planning for the beauty and wellness theme. My project is skincare review sentiment analysis, where I sort customer reviews into positive, negative and neutral and find what customers like and complain about most.
+In Week 2, I looked for public data that can support this project and planned how to use it.
 
-In Week 2, I looked for public data that can support this problem. I explored sources such as Kaggle datasets, Amazon Reviews 2023, Open Beauty Facts, Reddit, Google Trends and government portals like data.gov.in and WHO. I made a list of eight sources with links and compared them on accessibility, update frequency, reliability, pros and cons. I selected the Sephora Products and Skincare Reviews dataset as my main source because it has both review text and star ratings, and I plan to use a small Amazon Beauty sample to cross-check the results.
+*What I did*
 
-The report also explains my key variables, my plan for exploratory analysis including descriptive statistics, charts like histograms, box plots, word clouds and heatmaps, and statistical methods like correlation, t-test and chi-square. I explained how the data will help test my Week 1 hypotheses and listed the cleaning steps such as removing duplicates, handling missing values, fixing data types and cleaning text. I also assessed the quality and relevance of each source and noted limitations like biased reviews and US-focused data. This work is the base for Week 3, where I will clean the data and run the VADER sentiment analysis.
+- Explored sources such as Kaggle, Amazon Reviews 2023, Open Beauty Facts, Reddit, Google Trends, data.gov.in and WHO
+- Listed eight sources with links and compared them on how easy they are to access, how often they are updated, how reliable they are, and their pros and cons
+- Chose the *Sephora Products and Skincare Reviews* dataset as my main source, because it has both review text and star ratings
+- Planned to use a small Amazon Beauty sample to cross-check my results
+
+*What the report also covers*
+
+- Key variables in the data
+- Plan for exploring the data: basic statistics and charts (histograms, box plots, word clouds, heatmaps)
+- Statistical methods: correlation, t-test and chi-square
+- How the data will help test my Week 1 hypotheses
+- Cleaning steps: removing duplicates, handling missing values, fixing data types and cleaning text
+- Quality of each source and limitations, such as biased reviews and mostly US-based data
+
+This work is the base for Week 3, where I will clean the data and run VADER sentiment analysis.
 
 ### Week 2 files
 
-- 📄 [Week 2 – Data Sourcing Strategy](Week2_Data_Sourcing_Strategy .docx) – the full report
+- 📄 [Week 2 – Data Sourcing Strategy](Week2_Data_Sourcing_Strategy.docx) – the full report (downloads when clicked; open it in Word or Google Docs)
 - 📊 [sources_list.csv](sources_list.csv) – list of data sources with links, pros and cons
 - 📓 [week2_eda.ipynb](week2_eda.ipynb) – starter notebook that loads the Sephora data and makes first charts
 
-## Planned tools
+## Tools
 
 - Python (Google Colab / Jupyter Notebook)
 - Pandas – cleaning the data
@@ -49,7 +63,7 @@ The report also explains my key variables, my plan for exploratory analysis incl
 
 ## Selected dataset
 
-Sephora Products and Skincare Reviews (Kaggle) – I will confirm the licence before using it.
+Sephora Products and Skincare Reviews (Kaggle). I will confirm the licence before using it.
 
 ## Progress
 
