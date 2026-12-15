@@ -35,7 +35,7 @@ The report also explains my key variables, my plan for exploratory analysis incl
 
 ### Week 2 files
 
-- 📄 [Week2_Data_Sourcing_Strategy.docx](Week2_Data_Sourcing_Strategy.docx) – the full report
+- 📄 [Week2_Data_Sourcing_Strategy.docx](Week2_Data_Sourcing_Strategy(2).docx) – the full report
 - 📊 [sources_list.csv](sources_list.csv) – list of data sources with links, pros and cons
 - 📓 [week2_eda.ipynb](week2_eda.ipynb) – starter notebook that loads the Sephora data and makes first charts
 
