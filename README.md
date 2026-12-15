@@ -49,7 +49,7 @@ This work is the base for Week 3, where I will clean the data and run VADER sent
 
 ### Week 2 files
 
-- 📄 [Week 2 – Data Sourcing Strategy.docx](Week2_Data_Sourcing_Strategy.docx) – the full report (downloads when clicked; open it in Word or Google Docs)
+- 📄 [Week 2 – Data Sourcing Strategy.docx](Week2_Data_Sourcing_Strategy .docx) – the full report (downloads when clicked; open it in Word or Google Docs)
 - 📊 [sources_list.csv](sources_list.csv) – list of data sources with links, pros and cons
 - 📓 [week2_eda.ipynb](week2_eda.ipynb) – starter notebook that loads the Sephora data and makes first charts
 
