@@ -1,9 +1,0 @@
-No,Source,Link,Type,Pros,Cons
-1,Sephora Products and Skincare Reviews (Kaggle),https://www.kaggle.com/datasets/nenamalikah/sephora-products-and-skincare-reviews,CSV,"Ready to use, review text, rating, skin type, brand, price","One-time scrape, not updated, mostly US customers"
-2,Amazon Reviews 2023 (Beauty),https://amazon-reviews-2023.github.io/,Large review dataset,"Very large, review text and ratings","Huge files, needs sampling, not only skincare"
-3,Open Beauty Facts,https://world.openbeautyfacts.org/data,Open database / API,"Free, ingredient lists, global products","Crowd-sourced, many missing values, no reviews"
-4,Reddit API (r/SkincareAddiction),https://www.reddit.com/dev/api/,Social media text,Real opinions,"Needs API key, noisy text, usage limits"
-5,Google Trends (pytrends),https://trends.google.com/trends/,Search interest,"Interest over time, India data possible","Relative values only, rate limits"
-6,EU CosIng ingredient database,https://ec.europa.eu/growth/tools-databases/cosing/,Government database,Official ingredient names and functions,Hard to download in bulk
-7,data.gov.in,https://data.gov.in,Government portal,Official Indian data,Very few beauty datasets
-8,WHO Global Health Observatory,https://www.who.int/data/gho,Health statistics,Reliable health statistics,Not product-level
