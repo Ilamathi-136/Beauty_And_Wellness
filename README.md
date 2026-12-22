@@ -80,8 +80,8 @@ This week I designed a data cleaning and preprocessing pipeline for my skincare 
 I also explain the Python libraries I will use, such as pandas, NumPy, regex, NLTK, scikit-learn and rapidfuzz, and why they suit each task, with pseudo-code and Python examples. One idea in my plan is to flag questionable reviews, for example reviews written after getting a free product, instead of deleting them, so I can test later if the results change. The report also covers how I will document the process (cleaning log, data dictionary, functions, requirements file and Git) so the work can be repeated, and how clean data will improve the sentiment analysis and modelling in the next weeks.
 
 ## Week 3 files
--📄[ Week3_Data_Cleaning_Pipeline.docx](Week2_Data_Sourcing_Strategy.docx)– the full report
--📓 [Knotebook.ipynb](Knotebook.ipynb) – notebook that runs the cleaning steps and saves the cleaned data
--📋 [requirements.txt](requirements.txt) – Python libraries used
+- 📄[ Week3_Data_Cleaning_Pipeline.docx](Week2_Data_Sourcing_Strategy.docx)– the full report
+- 📓 [Knotebook.ipynb](Knotebook.ipynb) – notebook that runs the cleaning steps and saves the cleaned data
+- 📋 [requirements.txt](requirements.txt) – Python libraries used
 
 Progress table row to change: | 3 | Data cleaning and preprocessing pipeline | ✅ Done |
