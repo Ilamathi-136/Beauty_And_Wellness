@@ -72,3 +72,16 @@ Sephora Products and Skincare Reviews (Kaggle). I will confirm the licence befor
 | 1 | Problem definition and plan | ✅ Done |
 | 2 | Data sourcing strategy and EDA plan | ✅ Done |
 | 3 | Clean data, VADER sentiment scoring | ⏳ Coming next |
+
+Week 3: Data cleaning and preprocessing pipeline
+
+This week I designed a data cleaning and preprocessing pipeline for my skincare review sentiment analysis project. Raw review data has problems like missing values, duplicate rows, wrong data types, inconsistent labels, messy text and outliers, so it has to be cleaned before any analysis. My report explains ten pipeline steps with a flowchart and the reason behind each step: loading raw data, inspecting it, removing duplicates, fixing data types, handling missing values, standardizing categories, cleaning text, detecting outliers with the IQR method, adding flag columns, and scaling the data.
+
+I also explain the Python libraries I will use, such as pandas, NumPy, regex, NLTK, scikit-learn and rapidfuzz, and why they suit each task, with pseudo-code and Python examples. One idea in my plan is to flag questionable reviews, for example reviews written after getting a free product, instead of deleting them, so I can test later if the results change. The report also covers how I will document the process (cleaning log, data dictionary, functions, requirements file and Git) so the work can be repeated, and how clean data will improve the sentiment analysis and modelling in the next weeks.
+
+Week 3 files
+📄 Week3_Data_Cleaning_Pipeline.docx – the full report
+📓 week3_cleaning.ipynb – notebook that runs the cleaning steps and saves the cleaned data
+📋 requirements.txt – Python libraries used
+
+Progress table row to change: | 3 | Data cleaning and preprocessing pipeline | ✅ Done |
