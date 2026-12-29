@@ -85,3 +85,18 @@ I also explain the Python libraries I will use, such as pandas, NumPy, regex, NL
 - 📋 [requirements.txt](requirements.txt) – Python libraries used
 
 Progress table row to change: | 3 | Data cleaning and preprocessing pipeline | ✅ Done |
+
+## Week 4: Exploratory data analysis and feature engineering
+
+This week I planned and started the exploratory data analysis (EDA) of my skincare review data, and designed new features that can help later models. The EDA plan moves from simple to complex: one variable at a time, then two variables, then many variables, followed by text analysis of common words and phrases and time analysis of monthly trends. I chose statistical tests that suit review data, such as Spearman correlation, Kruskal-Wallis and chi-square with effect size, because ratings are ordinal and prices are skewed.
+
+For feature engineering, I listed more than twenty new features: VADER sentiment score, the gap between star rating and text sentiment, writing style (length, capital letters, exclamation marks), topic flags for texture, smell, packaging, price, breakouts and hydration, price tiers, smoothed brand average rating, review helpfulness, reviewer profile completeness, season and interaction variables. I also added code examples for normalization, encoding and interactions, and notes on avoiding data leakage.
+
+The report ends with a sample business scenario, where a brand launching a serum for sensitive skin uses these features to decide on packaging, price tier, ingredients and launch timing. The repository has the report and a notebook that runs the EDA and builds the features.
+
+### Week 4 files
+
+- 📄 [Week4_EDA_Feature_Engineering.docx](Week4_EDA_Feature_Engineering.docx) – the full report
+- 📓 [week4_eda_features.ipynb](week 4 kaggle.ipynb) – EDA charts, statistical tests and feature engineering
+
+Progress table row to change: `| 4 | EDA and feature engineering | ✅ Done |`
