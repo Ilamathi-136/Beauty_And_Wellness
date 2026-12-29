@@ -97,6 +97,6 @@ The report ends with a sample business scenario, where a brand launching a serum
 ### Week 4 files
 
 - 📄 [Week4_EDA_Feature_Engineering.docx](Week4_EDA_Feature_Engineering.docx) – the full report
-- 📓 [week4_eda_features.ipynb](week 4 kaggle.ipynb) – EDA charts, statistical tests and feature engineering
+- 📓 [Week 4 Kaggle Notebook](https://github.com/Ilamathi-136/Beauty_And_Wellness/blob/main/week%204%20kaggle.ipynb) – EDA charts, statistical tests and feature engineering
 
 Progress table row to change: `| 4 | EDA and feature engineering | ✅ Done |`
